@@ -20,7 +20,7 @@ jobs:
       - run: python trendsignal.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          BALANCE: "1000"
+          BALANCE: "100"
           RISK_PCT: "1"
           PAIRS: "EURUSD,GBPUSD,USDJPY,XAUUSD"
           TEST: ${{ inputs.test }}
